@@ -40,10 +40,15 @@
 
 # 기존 배지 명칭 변경
 ### 신입사원 
-: 
+: a. 어서와 우리 회사는 처음이지? 
+<br>
 <img src="https://github.com/9-1379/T3-R0-Document/assets/148875683/f88046ad-a67b-4e8f-b521-cea94de745fb" width="300px" >
 <br>
-: 만잘부!(만나서 반가워 잘부탁해!)
+<br>
+: b. 만잘부!(만나서 반가워 잘부탁해!)
+<br>
+<img src="https://github.com/9-1379/T3-R0-Document/assets/148875683/b859dc4f-ade3-4622-8e1c-ed8c3303c46c" width="300px" >
+
 
 ### 프로야근러
 : 사무실지박령 
