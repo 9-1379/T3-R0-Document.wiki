@@ -42,8 +42,6 @@
 ### 신입사원 
 : 
 <img src="https://github.com/9-1379/T3-R0-Document/assets/148875683/f88046ad-a67b-4e8f-b521-cea94de745fb" width="300px" >
-
-
 <br>
 ### 프로야근러
 : 회사지박령 ? 
