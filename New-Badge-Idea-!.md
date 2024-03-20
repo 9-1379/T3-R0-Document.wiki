@@ -43,6 +43,8 @@
 : 
 <img src="https://github.com/9-1379/T3-R0-Document/assets/148875683/f88046ad-a67b-4e8f-b521-cea94de745fb" width="300px" >
 <br>
+: 만잘부!(만나서 반가워 잘부탁해!)
+
 ### 프로야근러
 : 사무실지박령 
 <br>
