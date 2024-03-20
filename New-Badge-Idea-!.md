@@ -7,7 +7,7 @@
 
 ![image](https://github.com/9-1379/T3-R0-Document/assets/148875683/9ec40b1a-71f2-4a08-a5e6-13e8a6c48406)
 
-### [ X세대 이전 ]
+### [ 베이비붐 세대 ]
 : 베이비붐 세대([영어](https://ko.wikipedia.org/wiki/%EC%98%81%EC%96%B4): Baby Boom Generation)란 보통 제2차 세계 대전 이후 1946년부터 1964년까지, [베이비붐](https://ko.wikipedia.org/wiki/%EB%B2%A0%EC%9D%B4%EB%B9%84%EB%B6%90)이 일어난 시기에 출생한 세대를 말한다.
 
 ### [ X세대 ]
