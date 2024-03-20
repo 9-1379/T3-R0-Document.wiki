@@ -44,17 +44,19 @@
 <img src="https://github.com/9-1379/T3-R0-Document/assets/148875683/f88046ad-a67b-4e8f-b521-cea94de745fb" width="300px" >
 <br>
 ### 프로야근러
-: 회사지박령 ? 
+: 사무실지박령 
 <br>
 : 워라밸Zero   
 <br>
 : 집좀가세요,,  
 <br>
 ### 장기근속자
-: 중꺾마
+: 중꺾마의신
 ### 개근상
 : 극J-임명장
 <br>
 : Are you TJ?
 ### 프로리프레쉬러
 : 멘토님ver => 일은 언제하시죠?
+<br>
+: pro-YOLO족
