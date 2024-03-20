@@ -41,7 +41,9 @@
 # 기존 배지 명칭 변경
 ### 신입사원 
 : 
-!<image src="https://github.com/9-1379/T3-R0-Document/assets/148875683/05a42546-2b92-48ec-80f2-e9809fd6d39b" width="300px" >
+<img src="https://github.com/9-1379/T3-R0-Document/assets/148875683/f88046ad-a67b-4e8f-b521-cea94de745fb" width="300px" >
+
+
 <br>
 ### 프로야근러
 : 회사지박령 ? 
