@@ -70,17 +70,27 @@
 : pro-YOLO족
 
 ## 최종 배지 내역
-- 세대로 구분하기 
-X세대 : 생년월일 확인 후 작업
-Y 세대 : 생년월일 확인 후 작업
-Z 세대 : 생년월일 확인 후 작업
-- 신입사원 배지: 귀여운건 나도 알아
-    - 기준: 입사 후 6개월 이내 
-- 야근 배지: 회사 지박령 
-    - 기준: 당일 PM 7시~ 익일 AM 6시(3번)
-- 장기근속: 전석속의 그대
-    - 기준: 입사일로부터 10년
-- 연차 많이 쓴 사람: 워라벨 마스터
-    - 기준: 한해 연차 80% 사용  
-- 연차 쓰는 동안 기간: 도비는 자유에요
-    - 기준: 연차 발생 시 배지 부여  
+#### 세대별 배지 : x, y, z <br>
+- X세대 <br>
+![x](https://github.com/9-1379/T3-R0-Document/assets/148875683/5553665d-eea8-473d-8c55-61804bb47556) <br>
+- Y 세대 <br>
+![y](https://github.com/9-1379/T3-R0-Document/assets/148875683/67f93a2f-f9a8-453c-9f1a-09cc31ca83bd) <br>
+- Z 세대 <br>
+![z](https://github.com/9-1379/T3-R0-Document/assets/148875683/7340dc1c-39cb-452e-b4ef-592aa210e671) <br>
+#### 신입사원 배지: 귀여운건 나도 알아 
+- 기준: 입사 후 6개월 이내 <br>
+- ![cute](https://github.com/9-1379/T3-R0-Document/assets/148875683/43bc0d24-fb96-470d-863e-693782373025) <br>
+#### 야근 배지: 회사 지박령 
+- 기준: 당일 PM 7시~ 익일 AM 6시(3번) <br>
+- ![night_shift](https://github.com/9-1379/T3-R0-Document/assets/148875683/6e52edc3-19a7-4aec-b76c-d9fda3cd77f0) <br> 
+#### 장기근속: 전설속의 그대
+- 기준: 입사일로부터 10년 <br>
+![legend](https://github.com/9-1379/T3-R0-Document/assets/148875683/a807c3d5-8971-4a2b-93db-892c5bbe7442) <br>
+#### 연차 많이 쓴 사람: 워라벨 마스터
+- 기준: 한해 연차 80% 사용 <br>
+- ![work_and_life_balance](https://github.com/9-1379/T3-R0-Document/assets/148875683/c44ab490-4d8f-472e-b041-21417aa55e22) <br>
+#### 연차 사용자: 도비는 자유에요
+- 기준: 연차 발생 시 배지 부여 <br>
+- ![dobby_is_free](https://github.com/9-1379/T3-R0-Document/assets/148875683/37ac43aa-64e2-40aa-b715-24c253430bfd) <br>
+
+
